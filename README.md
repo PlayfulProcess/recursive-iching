@@ -53,13 +53,16 @@ structure. See [`docs/PLAYBOOK-FIELD-REPORT.md`](docs/PLAYBOOK-FIELD-REPORT.md) 
 honest account of where that doc was sufficient, where it was ambiguous or wrong, and the exact
 edits it needs for the next site.
 
-## Status
+## Status (Dec 17 2026)
 
-Content lifted from `recursive.eco-schemas`, chrome ported from `recursive-astrology`/
-`recursive-tarot`, verified locally with Playwright. **Not yet imported into recursive.eco**
-(`ids.json` maps each folder since Oct 6 2026; see `docs/BEFORE-CONNECTING-TO-RECURSIVE-ECO.md`) and not yet live on a custom domain (`CNAME` points
-at `iching.recursive.eco`, DNS/Pages settings are a separate handoff step). See `CHANGELOG.md` for
-the full build record.
+Live at [iching.recursive.eco](https://iching.recursive.eco), and imported into recursive.eco as
+the **I Ching** channel. Five grammars are public there (`ids.json` → `_public_now`): the Zhouyi
+core text, the Chinese original, the summarized 64, the Human Design categories and the repair
+practice. In the app's I Ching tab you can cast with any of these books, and read the same cast
+again through another book. The other folders in `grammars/` are drafts or Private for now.
+
+Content was first lifted from `recursive.eco-schemas`, with the site's chrome ported from
+`recursive-astrology` and `recursive-tarot`. `CHANGELOG.md` has the full build record.
 
 
 ## Book mode — a book you cast (September 2026)
